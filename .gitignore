@@ -1,2 +1,7 @@
 .venv/
 .deepeval/
+EDA_project_1/AIS_Data/AIS_Data/AIS_2020_*/
+EDA_project_1/AIS_Data/AIS_Data/*.parquet
+EDA_project_1/AIS_Data/AIS_Data/*.pkl
+EDA_project_1/AIS_Data/AIS_Data_Notebook/Section_2/*.parquet
+**/.ipynb_checkpoints/
